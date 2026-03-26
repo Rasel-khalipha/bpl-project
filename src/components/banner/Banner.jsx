@@ -18,8 +18,8 @@ const Banner = () => {
 						<p className="mb-5 font-medium text-[rgba(255,255,255)]/70">
 							Beyond Boundaries Beyond Limits
 						</p>
-						<div className="border-2 border-[#E2F701] w-48 py-2 mx-auto rounded-xl">
-							<button className="btn bg-[#E2F701] text-black hover:bg-[#c6d801]  shadow-[inset_4px_4px_20px_0px_rgba(rgba(19,19,19,.3) px-8 rounded-xl font-bold">
+						<div className="border-2 border-[#E2F701] bg-[#e2f701]/10 w-48 py-2 mx-auto rounded-xl">
+							<button className="btn bg-[#E2F701] text-black hover:bg-[#c6d801] outline-none shadow-[inset_4px_4px_20px_0px_rgba(rgba(19,19,19,.3) px-8 rounded-xl font-bold">
 								Claim Free Credit
 							</button>
 						</div>
